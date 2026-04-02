@@ -1,0 +1,35 @@
+
+:root{--bg:#0b0b0c;--card:#141416;--muted:#a1a1aa;--accent:#6b7280;--border:#27272a}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,Inter,Arial,sans-serif;background:var(--bg);color:#fff}
+a{color:#c7c7ff;text-decoration:none}
+.container{max-width:1200px;margin:0 auto;padding:24px}
+.header{position:sticky;top:0;background:rgba(11,11,12,.7);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;letter-spacing:.4px}
+.nav a{margin-left:18px;color:#e5e7eb}
+.btn{background:#1f2937;border:1px solid var(--border);padding:10px 16px;border-radius:10px}
+.btn.primary{background:#374151}
+.hero{padding:80px 24px;text-align:center;background:radial-gradient(1200px 400px at 50% -10%,#1f2937,transparent)}
+.hero h1{font-size:40px;margin:0 0 10px}
+.hero p{color:var(--muted);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#3f3f46}
+.section{padding:40px 24px}
+.section h2{margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center}
+.input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--border);background:#0f0f10;color:#fff}
+.footer{border-top:1px solid var(--border);color:var(--muted);text-align:center;padding:20px}
+.badge{display:inline-block;padding:4px 8px;border:1px solid var(--border);border-radius:999px;color:#d1d5db;font-size:12px}
+.progress{height:10px;background:#1f2937;border-radius:999px;overflow:hidden}
+.progress>div{height:100%;background:#6b7280;width:0%}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid var(--border);padding:10px;text-align:left}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center}
+.modal .box{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;max-width:520px;width:92%}
+.show{display:flex}
+@media(max-width:800px){.stats,.kpis{grid-template-columns:1fr 1fr}}

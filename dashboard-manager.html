@@ -1,0 +1,38 @@
+
+<!DOCTYPE html><html lang="uk"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manager</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="header"><div class="container wrap"><div class="logo">Manager</div><a class="btn" href="index.html">Вийти</a></div></header>
+
+<div class="container section">
+<div class="kpis">
+<div class="kpi"><b>12</b><div>Працівники</div></div>
+<div class="kpi"><b>78%</b><div>Середній прогрес</div></div>
+<div class="kpi"><b>5</b><div>Курси</div></div>
+<div class="kpi"><b>2</b><div>Прострочені</div></div>
+</div>
+
+<div class="grid" style="margin-top:16px">
+<div class="card">
+<h3>Команда</h3>
+<input id="empName" class="input" placeholder="Ім'я працівника"/>
+<button class="btn" onclick="addEmployee()">Додати</button>
+<ul id="empList"></ul>
+</div>
+
+<div class="card">
+<h3>Аналітика</h3>
+<table class="table">
+<tr><th>Курс</th><th>Проходження</th></tr>
+<tr><td>Сервіс</td><td>82%</td></tr>
+<tr><td>Гігієна</td><td>76%</td></tr>
+<tr><td>Продажі</td><td>88%</td></tr>
+</table>
+</div>
+</div>
+</div>
+
+<footer class="footer">© Вікторія Ляшук, 2026</footer>
+<script src="script.js"></script>
+</body></html>
